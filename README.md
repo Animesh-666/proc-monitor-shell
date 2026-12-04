@@ -1,9 +1,3 @@
-# Process Monitoring and Management Dashboard (Linux Terminal Edition)
-
-**Course:** Operating Systems (MAKAUT 5th Sem — PCC-CS502 / PCC-CS592)  
-**Group:** Group 4 (3D+IT) — Supratim Maiti, Bapinmoy Ghosh, Rochit Mukherjee, Animesh Mondal, Ritika Samanta  
-**Target Environment:** GNU Bash 4.0+ on Linux (Ubuntu, Debian, Fedora, Arch, WSL2 Ubuntu) — **Zero third-party packages, 100% offline**
-
 ---
 
 ## 1. Problem Statement
